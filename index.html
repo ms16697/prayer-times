@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Madina Prayer Times</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Al Madina Association</h1>
+            <h2>Prayer Times - November 2025</h2>
+            <div class="date-display">
+                <span id="current-date"></span>
+            </div>
+        </header>
+
+        <div class="prayer-times">
+            <div class="prayer-card fajr">
+                <h3>Fajr</h3>
+                <div class="time-info">
+                    <div class="time-row">
+                        <span class="label">Start:</span>
+                        <span class="start-time" id="fajr-start">--:--</span>
+                    </div>
+                    <div class="time-row">
+                        <span class="label">Iqamah:</span>
+                        <span class="iqamah-time" id="fajr-iqamah">--:--</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="prayer-card dhuhr">
+                <h3>Dhuhr</h3>
+                <div class="time-info">
+                    <div class="time-row">
+                        <span class="label">Start:</span>
+                        <span class="start-time" id="dhuhr-start">--:--</span>
+                    </div>
+                    <div class="time-row">
+                        <span class="label">Iqamah:</span>
+                        <span class="iqamah-time" id="dhuhr-iqamah">--:--</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="prayer-card asr">
+                <h3>Asr</h3>
+                <div class="time-info">
+                    <div class="time-row">
+                        <span class="label">Hanafi:</span>
+                        <span class="start-time" id="asr-hanafi">--:--</span>
+                    </div>
+                    <div class="time-row">
+                        <span class="label">Iqamah:</span>
+                        <span class="iqamah-time" id="asr-iqamah">--:--</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="prayer-card maghrib">
+                <h3>Maghrib</h3>
+                <div class="time-info">
+                    <div class="time-row">
+                        <span class="label">Start:</span>
+                        <span class="start-time" id="maghrib-start">--:--</span>
+                    </div>
+                    <div class="time-row">
+                        <span class="label">Iqamah:</span>
+                        <span class="iqamah-time" id="maghrib-iqamah">--:--</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="prayer-card isha">
+                <h3>Isha</h3>
+                <div class="time-info">
+                    <div class="time-row">
+                        <span class="label">Start:</span>
+                        <span class="start-time" id="isha-start">--:--</span>
+                    </div>
+                    <div class="time-row">
+                        <span class="label">Iqamah:</span>
+                        <span class="iqamah-time" id="isha-iqamah">--:--</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="next-prayer">
+            <h3>Next Prayer: <span id="next-prayer-name">--</span></h3>
+            <p>Time remaining: <span id="time-remaining">--:--:--</span></p>
+        </div>
+
+        <footer>
+            <p>Al Madina Association - Prayer Times</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
